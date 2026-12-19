@@ -1,8 +1,8 @@
-# 🧬 Predictive modeling using gene expression in Switchgrass
+# 🧬 Multi-omic integration using interpretable machine learning reveals genetic mechanisms of trait variation and phenotypic plasticity in switchgrass
 
 This repository contains code and scripts for the study:
 
-**"Predictive modeling of gene expression reveals genetic, epistatic, and gene-by-environment interactions driving trait variation in switchgrass"**  
+DOI: https://doi.org/10.7554/eLife.111208
 
 ---
 
